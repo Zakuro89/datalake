@@ -25,6 +25,8 @@ Cela permet de tenir une bonne conduite de projet. Le pipeline complet permet d'
 
 Le projet ne fonctionne pas.En effet, la génération par IA de ce projet pose plusieurs problèmes (variables systèmes, chemins d'accès, compatibilité OS). Les fichiers à lire n'existent pas (client?) et un problème de JAVA malgré 6 heures de tentatives fait qu'il est impossible d'exécuter le code. Google Collab n'est pas davantage efficace, puisque si les problèmes JAVA n'existent pas, les autres demeurent.
 
+### La théorie de la "pratique" - par chatGPT
+
 ## 📘 Data Lake Notebooks Overview
 
 Ce dépôt contient deux notebooks PySpark qui explorent et transforment les données selon l’architecture **Medallion (Bronze → Silver → Gold)**.
